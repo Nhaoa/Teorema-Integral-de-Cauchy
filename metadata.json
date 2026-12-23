@@ -1,0 +1,6 @@
+{
+  "name": "Teorema Integral de Cauchy",
+  "description": "Explorador interativo e animado do Teorema Integral de Cauchy e laboratório visual de funções complexas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
